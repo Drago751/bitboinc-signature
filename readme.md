@@ -1,0 +1,1 @@
+Automatically updated BitBoinc signature
